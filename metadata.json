@@ -1,0 +1,6 @@
+{
+  "name": "ScholarDesk – Academic Study Portal",
+  "description": "AI-powered Academic Study Portal for college semester preparation featuring MANIT branch-wise subjects, unit-wise notes, previous year papers, Gemini AI doubt assistant, and SGPA/CGPA calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
